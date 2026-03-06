@@ -1,0 +1,11 @@
+Purpose
+Authentication
+Authorization
+User profile management
+
+Endpoints
+POST /auth/register
+POST /auth/login
+GET /users/{id}
+PUT /users/{id}
+POST /users/{id}/addresses

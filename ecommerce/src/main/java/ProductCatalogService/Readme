@@ -1,0 +1,17 @@
+Purpose
+Manage products
+Read-heavy service
+
+Endpoints
+POST /products
+GET /products/{id}
+GET /products?search=&category=
+PUT /products/{id}
+DELETE /products/{id}
+
+Responsibilities
+Product validation
+Category hierarchy
+Price updates
+Publish product events (optional later)
+

@@ -1,0 +1,13 @@
+Purpose
+Handle payments
+Async confirmation
+
+
+Endpoints
+POST /payments/initiate
+POST /payments/webhook
+GET /payments/{orderId}
+
+
+
+

@@ -1,0 +1,15 @@
+Purpose
+Temporary user cart
+Fast access
+
+Endpoints
+POST /cart/items
+DELETE /cart/items/{productId}
+GET /cart
+DELETE /cart/clear
+
+Responsibilities
+Add/remove items
+Maintain price snapshot
+Redis TTL handling
+

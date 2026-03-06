@@ -1,0 +1,16 @@
+Purpose
+Stock management
+Prevent overselling
+
+Endpoints
+POST /inventory/reserve
+POST /inventory/release
+GET /inventory/{productId}
+
+
+Responsibilities
+Reserve stock
+Release stock
+Handle concurrency
+Idempotency checks
+
