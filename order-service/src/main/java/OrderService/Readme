@@ -1,0 +1,23 @@
+Purpose
+Handle payments
+Async confirmation
+
+
+Endpoints
+POST /payments/initiate
+POST /payments/webhook
+GET /payments/{orderId}
+
+
+//My projects include
+Spring Boot
+Microservices
+Feign
+Kafka
+Global Exception Handling
+Validation
+Transactions
+Event Driven Architecture
+
+
+
